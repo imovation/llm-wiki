@@ -1,35 +1,35 @@
 {
   "codegraph": {
     "version": "v1.6.7",
-    "checked": "2026-12-29"
+    "checked": "2026-12-30"
   },
   "comet": {
     "version": "0.6.1",
-    "checked": "2026-12-29"
+    "checked": "2026-12-30"
   },
   "graphify": {
-    "version": "v0.9.137",
-    "checked": "2026-12-29"
+    "version": "v0.9.138",
+    "checked": "2026-12-30"
   },
   "llm-wiki-compiler": {
-    "version": "v1.7.0",
-    "checked": "2026-12-29"
+    "version": "v1.8.0",
+    "checked": "2026-12-30"
   },
   "nashsu-llm-wiki": {
     "version": "v0.6.13",
-    "checked": "2026-12-29"
+    "checked": "2026-12-30"
   },
   "openspec": {
-    "version": "2.4.2",
-    "checked": "2026-12-29"
+    "version": "2.5.0",
+    "checked": "2026-12-30"
   },
   "openwiki": {
     "version": "v0.11.0",
-    "checked": "2026-12-29"
+    "checked": "2026-12-30"
   },
   "qmd": {
     "version": "v2.9.0",
-    "checked": "2026-12-29"
+    "checked": "2026-12-30"
   },
   "llm-wiki-skill": {
     "version": "2.1.0",
